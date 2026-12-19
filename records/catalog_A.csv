@@ -1,0 +1,9 @@
+record_id,source_ref,display_name,recorded_date,observed_copy_date,status,custody_note
+A-014,SRC-019,forum_capture_019.html,2019-04-22,2019-04-23,source,first logged copy
+A-021,SRC-031,meeting_note_02_fragment.txt,2019-06-12,2019-06-12,fragment,header incomplete
+A-029,SRC-044,voice_note_01.wav,2020-02-08,2020-02-08,source,transfer sheet not attached
+A-033,SRC-050,report_working_v2.pdf,2021-02-11,2021-02-12,working,attachment list retained
+A-036,SRC-057,appendix_c_draft.pdf,2021-02-11,2021-02-12,source,field dates copied from paper slip
+A-041,SRC-063,final_report_review.pdf,2021-03-19,2021-03-19,review,page count 14
+A-052,SRC-071,revision_register.csv,2021-04-02,2021-04-02,source,pre-normalization field names
+A-060,SRC-080,orbit_index.txt,2022-01-14,2022-01-14,working,independent index draft
