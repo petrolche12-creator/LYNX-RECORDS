@@ -1,0 +1,12 @@
+APPENDIX C — ATTACHMENT ORDER
+Recovered with SRC-082 / independent copy C
+Sheet date: not visible
+
+01  summary_table.csv
+02  revision_register_excerpt.csv
+03  transfer_note_audio_01.txt
+04  appendix_c_margin_scan_02.png
+05  report_review_page14_scan.png
+
+Handwritten at bottom:
+"Do not reorder by export date."
