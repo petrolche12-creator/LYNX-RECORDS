@@ -1,0 +1,9 @@
+entry_ref,register_state,export_label,record_status,comment
+R-11,rev_09,working,partial,Earlier state; not all source refs migrated
+R-12,rev_10,working,present,Column names changed
+R-13,rev_12,review,partial,One link points to an old folder label
+R-14,rev_14,review,mixed,Register state label used in meeting notes
+R-14A,rev_14,export_A,partial,Snapshot label copied from register
+R-14B,rev_14,export_B,present,Public export uses normalized fields
+R-15,rev_15,working,present,New identifier field introduced
+R-16,rev_16,review,partial,Legacy rows not fully reconciled
