@@ -1,0 +1,8 @@
+asset_id,filename,recorded_date,transfer_date,processing,stored_as,notes
+AUD-01,room_note_01.wav,2019-04-23,2019-04-24,none,source,original transfer sheet referenced
+AUD-01-L,room_note_01_listening.wav,2019-04-23,2019-04-25,level_adjustment,listening,not source audio
+AUD-02,transfer_check.wav,2021-01-17,2021-01-18,none,source,old transfer sheet requested
+AUD-02-N,transfer_check_norm.wav,2021-01-17,2021-01-19,normalization,listening,processing note says "normalized"
+AUD-03,room_ambient_03.wav,2021-02-01,2021-02-01,none,source,partial duration in index
+AUD-04,review_call_fragment.wav,2021-03-26,2021-03-28,none,copy,not confirmed as complete
+AUD-05,voice_memo_05.wav,2022-01-20,2022-01-21,noise_reduction,working,working copy only
