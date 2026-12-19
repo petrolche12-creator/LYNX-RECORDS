@@ -1,0 +1,7 @@
+attachment_id,filename,mentioned_in,copy_status,notes
+ATT-01,summary_table.csv,section_2,available,public extract
+ATT-02,revision_register_excerpt.csv,section_3,available,normalized header
+ATT-03,transfer_note_audio_01.txt,audio_collection,referenced,not included in this release
+ATT-04,appendix_c_review.pdf,review_set,not_in_public_preview,listed in saved review notes
+ATT-05,minutes_draft_2021-04.txt,forum_thread_004,referenced,partial export
+ATT-06,orbit_index_working.txt,accession_2022,available,independent working index
