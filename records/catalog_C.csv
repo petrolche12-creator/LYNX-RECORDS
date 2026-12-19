@@ -1,0 +1,9 @@
+record_id,source_ref,display_name,recorded_date,observed_copy_date,status,custody_note
+C-014,SRC-019,forum_capture_019_copy.html,2019-04-22,2020-08-03,copy,copy source not fully logged
+C-021,SRC-031,meeting_note_02_fragment.txt,2019-06-12,2020-07-14,fragment,header missing
+C-029,SRC-044,voice_note_01_backup.wav,2020-02-08,2020-02-10,backup,not the first stored copy
+C-033,SRC-050,report_working_v2_duplicate.pdf,2021-02-11,2021-02-13,duplicate,attachment list intact
+C-036,SRC-057,appendix_c_draft_copy.pdf,2021-02-11,2020-11-29,copy,date field inherited from source index
+C-041,SRC-063,final_report_v3_preview.pdf,2021-03-19,2021-03-21,preview,not byte-identical to public export
+C-052,SRC-071,revision_register_old.csv,2021-04-02,2021-04-06,partial,previous export state
+C-060,SRC-080,orbit_index_working.txt,2022-01-14,2022-01-14,working,early independent index
