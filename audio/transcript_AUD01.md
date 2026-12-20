@@ -1,3 +1,8 @@
+**Recording date:** 2019-04-23 09:16:40 UTC  
+**Transcript prepared:** 2022-01-21 18:47:03 UTC  
+**Prepared by:** ECHO  
+**Revision:** 01 (partial)  
+
 # AUD-01 — room_note_01
 
 **Transcript status:** partial working transcript  
