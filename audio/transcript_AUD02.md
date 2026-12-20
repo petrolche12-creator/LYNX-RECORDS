@@ -1,3 +1,8 @@
+**Recording date:** 2021-01-17 13:08:11 UTC  
+**Transcript prepared:** 2022-01-21 18:47:03 UTC  
+**Prepared by:** ECHO  
+**Revision:** 02 (rough draft)  
+
 # AUD-02 — transfer_check
 
 **Transcript status:** rough draft  
