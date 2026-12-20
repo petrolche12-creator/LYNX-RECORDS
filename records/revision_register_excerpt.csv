@@ -1,3 +1,8 @@
+# File created: 2020-11-05T19:44:18Z
+# Maintained by: NULL
+# Revision: 14 (register state)
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 entry_ref,register_state,export_label,record_status,comment
 R-11,rev_09,working,partial,Earlier state; not all source refs migrated
 R-12,rev_10,working,present,Column names changed
