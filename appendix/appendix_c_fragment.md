@@ -1,3 +1,7 @@
+**Scan received:** 2021-02-14 16:22:08 UTC  
+**Filed by:** NEXUS  
+**Transcription revision:** 02  
+
 # Appendix C — item-level review exceptions
 **Source reference:** SRC-082  
 **Container:** independent copy C  
