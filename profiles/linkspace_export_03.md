@@ -1,3 +1,7 @@
+**Exported:** 2022-01-22 11:03:18 UTC  
+**Exported by:** ORBIT  
+**Revision:** 03 (partial export)  
+
 # LINKSPACE — export 03
 **Export date:** 2022-01-22  **Status:** partial  
 *The profile service and all listed accounts are fictional.*
@@ -12,7 +16,7 @@
 
 ## @vera_notes
 **Bio:** analyst / evidence before conclusion  
-**2021-02-19:** “Minor difference” is doing a lot of work in that sentence.  
+**2021-02-19:** "Minor difference" is doing a lot of work in that sentence.  
 **2021-04-06:** I am not asking for a prettier table. I am asking for the old rows to stay visible.  
 **2022-01-08:** Spent half a day proving that two exports were not two independent sources. It happens.
 
