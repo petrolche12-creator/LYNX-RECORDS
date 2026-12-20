@@ -1,3 +1,8 @@
+# File created: 2020-06-02T15:22:30Z
+# Maintained by: NEXUS
+# Revision: 02
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 record_id,source_ref,display_name,recorded_date,observed_copy_date,status,custody_note
 C-014,SRC-019,forum_capture_019_copy.html,2019-04-22,2020-08-03,copy,independent backup; source transfer not logged
 C-021,SRC-031,meeting_note_02_fragment.txt,2019-06-12,2020-07-14,fragment,header missing from all copies
