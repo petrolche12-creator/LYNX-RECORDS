@@ -1,3 +1,7 @@
+**Created:** 2020-08-04 08:51:00 UTC  
+**First post by:** NULL  
+**Revision:** 01  
+
 # LYNX Forum / thread 002
 **Title:** Dates in the register  
 **Created:** 2020-08-04  
