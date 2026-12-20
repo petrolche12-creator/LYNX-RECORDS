@@ -1,3 +1,8 @@
+# File created: 2022-01-21T18:47:03Z
+# Recorded by: ECHO
+# Revision: 03
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 asset_id,filename,recorded_date,transfer_date,processing,stored_as,notes
 AUD-01,room_note_01.wav,2019-04-23,2019-04-24,none,source,original transfer sheet referenced
 AUD-01-L,room_note_01_listening.wav,2019-04-23,2019-04-25,level_adjustment,listening,not source audio
