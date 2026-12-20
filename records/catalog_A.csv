@@ -1,3 +1,8 @@
+# File created: 2019-11-21T20:18:37Z
+# Compiled by: NEXUS
+# Revision: 01
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 record_id,source_ref,display_name,recorded_date,observed_copy_date,status,custody_note
 A-014,SRC-019,forum_capture_019.html,2019-04-22,2019-04-23,source,first logged copy
 A-021,SRC-031,meeting_note_02_fragment.txt,2019-06-12,2019-06-12,fragment,header incomplete
