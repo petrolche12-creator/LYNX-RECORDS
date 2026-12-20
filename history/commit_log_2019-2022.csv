@@ -1,3 +1,8 @@
+# Exported: 2026-12-20T10:52:00+03:00
+# Export type: reconstructed fictional repository history
+# Time zone for historical entries: UTC (Z)
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 timestamp_utc,actor,archive_ref,parent_ref,branch,message,changed_paths,record_note
 2019-04-11T09:14:22Z,NEXUS,LNX-19-0411-01,,main,"init: create LINE collection workspace","README.txt;records/README.txt;notes/scope.md","Initial informal workspace"
 2019-04-18T16:42:08Z,GREY,LNX-19-0418-02,LNX-19-0411-01,main,"docs: add collection notes and source labels","notes/collection-log.txt;records/source-labels.txt","Labels not consistently applied"
