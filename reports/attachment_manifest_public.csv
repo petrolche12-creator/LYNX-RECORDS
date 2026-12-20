@@ -1,3 +1,8 @@
+# File created: 2021-03-04T09:56:33Z
+# Prepared by: MARGIN
+# Revision: 03 (public attachment manifest)
+# CSV note: lines beginning with # are file metadata; skip them when importing.
+
 attachment_id,filename,mentioned_in,copy_status,notes
 ATT-01,summary_table.csv,section_2,available,public extract
 ATT-02,revision_register_excerpt.csv,section_3,available,normalized header
