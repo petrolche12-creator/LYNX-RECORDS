@@ -1,3 +1,7 @@
+**Created:** 2021-03-26 09:14:00 UTC  
+**First post by:** NEXUS  
+**Revision:** 02  
+
 # LYNX Forum / thread 004
 **Title:** What counts as a copy?  
 **Created:** 2021-03-26  
